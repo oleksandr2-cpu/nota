@@ -1,0 +1,2 @@
+# nota
+app for notes
